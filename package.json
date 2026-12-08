@@ -11,7 +11,7 @@
     "dist": "npm-run-all css assets",
     "docs": "node build/docs.mjs",
     "watch": "sass --watch --poll --style expanded --pkg-importer=node src/styles/index.scss:dist/css/uba-bootstrap-theme.css",
-    "serve": "live-server --open=/static/showcase.html",
+    "serve": "echo \"Showcase: http://localhost:8080/static/showcase.html\" && python3 -m http.server 8080",
     "start": "npm-run-all --parallel watch serve",
     "test": "stylelint \"src/**/*.scss\"",
     "release": "release-it",
@@ -48,8 +48,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.19",
     "clean-css-cli": "^5.6.3",
-    "live-server": "^1.2.2",
-    "npm-run-all": "^4.1.5",
+    "npm-run-all2": "^9.1.0",
     "postcss": "^8.4.38",
     "postcss-cli": "^11.0.0",
     "release-it": "^21.0.2",
@@ -60,6 +59,6 @@
     "stylelint-order": "^8.1.1"
   },
   "dependencies": {
-    "bootstrap": "5.3.8"
+    "bootstrap": "5.3.9"
   }
 }
