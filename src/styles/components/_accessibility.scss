@@ -20,3 +20,18 @@
     color: $uba-white;
   }
 }
+
+// Stop spinners instead of Bootstrap's slowed-down animation
+@if $enable-reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    .spinner-border,
+    .spinner-grow {
+      animation: none;
+    }
+
+    // spinner-grow is only visible through its animation (opacity: 0)
+    .spinner-grow {
+      opacity: 1;
+    }
+  }
+}

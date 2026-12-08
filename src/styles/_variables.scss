@@ -41,6 +41,7 @@ $uba-focus-ring-box-shadow:
   0 0 0 ($uba-focus-ring-gap + $uba-focus-ring-width) $uba-focus-ring-color !default;
 
 $focus-ring-box-shadow: $uba-focus-ring-box-shadow !default;
+$form-select-focus-box-shadow: $uba-focus-ring-box-shadow !default;
 
 $input-border-color:       $uba-gray !default;
 $input-focus-border-color: $uba-gray !default;
